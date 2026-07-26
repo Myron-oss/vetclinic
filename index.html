@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ветеринарна клініка MyVet в Одесі. Первинний прийом, терапія, діагностика, УЗД, лабораторні аналізи, хірургія, стоматологія, вакцинація, кастрація, стерилізація та стаціонар.">
+    <meta name="theme-color" content="#f7f5ee">
+    <link rel="icon" href="data:,">
+    <title>MyVet — ветеринарна клініка в Одесі</title>
+
+    <!-- Сучасний шрифт: за потреби цей рядок можна видалити, сайт використає системний шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Посилання для швидкого переходу до вмісту з клавіатури -->
+    <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+    <!-- Шапка сайту -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="MyVet — на головну">
+                <span class="brand-mark" aria-hidden="true">🐾</span>
+                <span class="brand-name">
+                    <strong>MyVet</strong>
+                    <small>ветеринарна клініка</small>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Головна навігація">
+                <a class="is-active" href="index.html" aria-current="page">Головна</a>
+                <a href="index.html#about">Про нас</a>
+                <a href="#services">Послуги</a>
+                <a href="index.html#contacts">Контакти</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="header-phone">
+                    <span aria-hidden="true">☎</span>
+                    <span class="phone-pair"><a href="tel:+380978664789">+380 97 866 47 89</a></span>
+                </div>
+                <a class="header-viber" href="viber://chat?number=%2B380978664789" aria-label="Написати у Viber">Viber</a>
+                <a class="button button-small" href="#appointment">Записатися</a>
+            </div>
+
+            <!-- Кнопка мобільного меню -->
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Головний екран -->
+        <section class="hero" aria-labelledby="hero-title">
+            <!-- Фото винесене в окремий шар, щоб розмиття не впливало на текст -->
+            <div class="hero-background" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&amp;fit=crop&amp;w=2000&amp;q=90" alt="" width="2000" height="1300" fetchpriority="high">
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-kicker"><span aria-hidden="true">●</span> Ветеринарна клініка в Одесі</p>
+                    <h1 id="hero-title">Тут піклуються про вашого улюбленця, як про свого</h1>
+                    <p class="hero-lead">MyVet знаходиться за адресою: вул. Академіка Корольова, 54, Одеса. Працюємо щодня з 08:00 до 19:00.</p>
+
+                    <div class="hero-actions">
+                        <a class="button button-large" href="#appointment">Записатися <span aria-hidden="true">→</span></a>
+                        <a class="button button-large button-outline" href="tel:+380978664789"><span aria-hidden="true">☎</span> Подзвонити</a>
+                    </div>
+                </div>
+
+                <div class="hero-trust-card">
+                    <span class="hero-trust-icon" aria-hidden="true">🐾</span>
+                    <span><strong>MyVet в Одесі</strong><small>щодня 08:00–19:00</small></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Основні послуги розміщені одразу після першого екрана -->
+        <section class="section services home-services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-heading centered reveal">
+                    <p class="eyebrow">Турбота на кожному етапі</p>
+                    <h2 id="services-title">Наші послуги</h2>
+                    <p>Від профілактики до лікування — уважно допомагаємо улюбленцям і зрозуміло пояснюємо кожен крок.</p>
+                </div>
+
+                <div class="home-services-grid">
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Ветеринар оглядає собаку" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">🐾</span>
+                            <h3>Первинний прийом</h3>
+                            <p>Первинна консультація та огляд тварини.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1698919485671-51681c867495?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Спокійний кіт відпочиває" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">🩺</span>
+                            <h3>Терапія</h3>
+                            <p>Терапевтичний прийом тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Огляд тварини у ветеринарній клініці" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">🔎</span>
+                            <h3>Діагностика</h3>
+                            <p>Діагностичне обстеження тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1654895716780-b4664497420d?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Ветеринар із собакою в кабінеті" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">◉</span>
+                            <h3>УЗД</h3>
+                            <p>Ультразвукове дослідження тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1770836037275-38b44e4b101f?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Тварина під час ветеринарного прийому" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">🧪</span>
+                            <h3>Лабораторні аналізи</h3>
+                            <p>Лабораторні дослідження для тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1654895716780-b4664497420d?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Лікар тримає собаку у ветеринарному кабінеті" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">✚</span>
+                            <h3>Хірургія</h3>
+                            <p>Хірургічні послуги для тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1741230713152-244939ffbd75?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Пес із відкритою усмішкою" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">🦷</span>
+                            <h3>Стоматологія</h3>
+                            <p>Стоматологічні послуги для тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1770836037275-38b44e4b101f?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Цуценя на ветеринарному прийомі" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">💉</span>
+                            <h3>Вакцинація</h3>
+                            <p>Вакцинація тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Домашній пес на прогулянці" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">♂</span>
+                            <h3>Кастрація</h3>
+                            <p>Кастрація тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1698919485671-51681c867495?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Домашній кіт у спокійній атмосфері" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">♀</span>
+                            <h3>Стерилізація</h3>
+                            <p>Стерилізація тварин.</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card reveal">
+                        <figure class="home-service-image"><img src="https://images.unsplash.com/photo-1698919485671-51681c867495?auto=format&amp;fit=crop&amp;w=640&amp;h=360&amp;q=70" alt="Кіт відпочиває на м’якій ковдрі" width="640" height="360" loading="lazy" decoding="async"></figure>
+                        <div class="home-service-body">
+                            <span class="home-service-icon" aria-hidden="true">▣</span>
+                            <h3>Стаціонар</h3>
+                            <p>Стаціонар для тварин.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок про клініку та фотогалерея -->
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div class="about-copy reveal">
+                    <p class="eyebrow">Про MyVet</p>
+                    <h2 id="about-title">Ветеринарна клініка в Одесі</h2>
+                    <p class="about-lead">MyVet працює за адресою: вул. Академіка Корольова, 54, Одеса.</p>
+                    <p>На сайті можна ознайомитися з основними послугами клініки та залишити заявку на прийом.</p>
+                    <ul class="check-list">
+                        <li><span aria-hidden="true">✓</span> 11 основних ветеринарних послуг</li>
+                        <li><span aria-hidden="true">✓</span> Працюємо щодня 08:00–19:00</li>
+                        <li><span aria-hidden="true">✓</span> Запис телефоном або через форму</li>
+                    </ul>
+                    <a class="button button-secondary" href="#contacts">Знайти нас на мапі</a>
+                </div>
+
+                <!-- Галерея: ці фото можна замінити реальними знімками клініки -->
+                <div class="about-gallery reveal">
+                    <figure class="gallery-main"><img src="https://images.unsplash.com/photo-1700665537604-412e89a285c3?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Лікарі разом із собакою у ветеринарній клініці" width="1000" height="850" loading="lazy"></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1509205477838-a534e43a849f?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Кіт і собака відпочивають поруч" width="700" height="520" loading="lazy"></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1546377791-2e01b4449bf0?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Кіт і собака у затишній домашній атмосфері" width="700" height="520" loading="lazy"></figure>
+                    <figure class="gallery-accent"><span aria-hidden="true">🐾</span><strong>MyVet в Одесі</strong><small>щодня 08:00–19:00</small></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Швидкий контакт із клінікою -->
+        <section class="emergency-section" aria-labelledby="emergency-title">
+            <div class="container emergency-card reveal">
+                <div class="emergency-icon" aria-hidden="true">!</div>
+                <div>
+                    <p class="eyebrow">Зв’язок із клінікою</p>
+                    <h2 id="emergency-title">Потрібно записати улюбленця?</h2>
+                    <p>Зателефонуйте до MyVet або залиште заявку через форму на сайті.</p>
+                </div>
+                <div class="emergency-phone"><small>Телефон</small><strong class="phone-pair"><a href="tel:+380978664789">+380 97 866 47 89</a></strong></div>
+            </div>
+        </section>
+
+        <!-- Графік роботи: поточний день підсвічує JavaScript -->
+        <section class="section schedule" id="schedule" aria-labelledby="schedule-title">
+            <div class="container schedule-grid">
+                <div class="schedule-copy reveal">
+                    <p class="eyebrow">Плануйте візит</p>
+                    <h2 id="schedule-title">Графік роботи</h2>
+                    <p>MyVet працює щодня з 08:00 до 19:00.</p>
+                    <div class="today-status" id="today-status" aria-live="polite">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Перевіряємо графік на сьогодні…</span>
+                    </div>
+                    <a class="text-button" href="tel:+380978664789">Зателефонувати <span aria-hidden="true">→</span></a>
+                </div>
+
+                <div class="schedule-table-card reveal">
+                    <table class="schedule-table">
+                        <caption class="visually-hidden">Графік роботи ветеринарної клініки за днями тижня</caption>
+                        <tbody>
+                            <tr data-day="1"><th scope="row"><span>Пн</span> Понеділок</th><td>08:00–19:00</td></tr>
+                            <tr data-day="2"><th scope="row"><span>Вт</span> Вівторок</th><td>08:00–19:00</td></tr>
+                            <tr data-day="3"><th scope="row"><span>Ср</span> Середа</th><td>08:00–19:00</td></tr>
+                            <tr data-day="4"><th scope="row"><span>Чт</span> Четвер</th><td>08:00–19:00</td></tr>
+                            <tr data-day="5"><th scope="row"><span>Пт</span> П’ятниця</th><td>08:00–19:00</td></tr>
+                            <tr data-day="6"><th scope="row"><span>Сб</span> Субота</th><td>08:00–19:00</td></tr>
+                            <tr data-day="0"><th scope="row"><span>Нд</span> Неділя</th><td>08:00–19:00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Часті запитання -->
+        <section class="section faq" aria-labelledby="faq-title">
+            <div class="container faq-grid">
+                <div class="faq-intro reveal">
+                    <p class="eyebrow">Корисно знати</p>
+                    <h2 id="faq-title">Часті запитання</h2>
+                    <p>Не знайшли відповідь? Напишіть або зателефонуйте — ми підкажемо.</p>
+                    <a class="messenger-link" href="viber://chat?number=%2B380978664789"><span aria-hidden="true">✉</span> Написати у Viber</a>
+                </div>
+
+                <div class="accordion reveal">
+                    <article class="faq-item">
+                        <h3><button type="button" aria-expanded="false"><span>Як записатися на прийом?</span><span class="faq-plus" aria-hidden="true">+</span></button></h3>
+                        <div class="faq-answer" hidden><p>Зателефонуйте за номером <a href="tel:+380978664789">+380 97 866 47 89</a> або залиште заявку через форму на сайті.</p></div>
+                    </article>
+                    <article class="faq-item">
+                        <h3><button type="button" aria-expanded="false"><span>Які послуги доступні?</span><span class="faq-plus" aria-hidden="true">+</span></button></h3>
+                        <div class="faq-answer" hidden><p>Первинний прийом, терапія, діагностика, УЗД, лабораторні аналізи, хірургія, стоматологія, вакцинація, кастрація, стерилізація та стаціонар.</p></div>
+                    </article>
+                    <article class="faq-item">
+                        <h3><button type="button" aria-expanded="false"><span>Коли працює MyVet?</span><span class="faq-plus" aria-hidden="true">+</span></button></h3>
+                        <div class="faq-answer" hidden><p>Клініка працює щодня з 08:00 до 19:00.</p></div>
+                    </article>
+                    <article class="faq-item">
+                        <h3><button type="button" aria-expanded="false"><span>Де знаходиться клініка?</span><span class="faq-plus" aria-hidden="true">+</span></button></h3>
+                        <div class="faq-answer" hidden><p>вул. Академіка Корольова, 54, Одеса.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакти, карта та форма запису -->
+        <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+            <div class="container">
+                <div class="section-heading split contacts-heading reveal">
+                    <div><p class="eyebrow">Чекаємо на вас</p><h2 id="contacts-title">Контакти</h2></div>
+                    <p>вул. Академіка Корольова, 54, Одеса. Для запису зателефонуйте або скористайтеся формою.</p>
+                </div>
+
+                <div class="contacts-grid">
+                    <aside class="contact-panel reveal" aria-label="Контактна інформація">
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">⌖</span>
+                            <span><small>Адреса</small><strong>вул. Академіка Корольова, 54,<br>Одеса</strong></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">☎</span>
+                            <span><small>Телефон</small><strong class="phone-pair"><a href="tel:+380978664789">+380 97 866 47 89</a></strong></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">◷</span>
+                            <span><small>Графік</small><strong>08:00–19:00<br>щодня</strong></span>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="https://instagram.com/myvet_clinic" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> Instagram</a>
+                            <a href="viber://chat?number=%2B380978664789"><span aria-hidden="true">✉</span> Viber</a>
+                            <a href="tg://resolve?phone=380978664789"><span aria-hidden="true">➤</span> Telegram</a>
+                        </div>
+                        <p class="instagram-handle">@myvet_clinic</p>
+                    </aside>
+
+                    <div class="contact-main reveal">
+                        <div class="map-frame">
+                            <!-- Стандартна карта Google за адресою клініки -->
+                            <iframe src="https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB.%20%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D0%BA%D0%B0%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%2C%2054%2C%20%D0%9E%D0%B4%D0%B5%D1%81%D0%B0&amp;output=embed" title="Мапа розташування ветеринарної клініки MyVet" width="800" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        </div>
+
+                        <!-- Демонстраційна форма: дані поки нікуди не надсилаються -->
+                        <form class="appointment-form" id="appointment" novalidate action="https://formspree.io/f/mqerqpqn" method="POST">
+                            <div class="form-heading">
+                                <p class="eyebrow">Онлайн-запис</p>
+                                <h3>Запишіть улюбленця на прийом</h3>
+                                <p>Залиште контакти — адміністратор зателефонує, щоб узгодити зручний час.</p>
+                            </div>
+
+                            <div class="form-fields">
+                                <div class="form-field">
+                                    <label for="name">Ваше ім’я <span aria-hidden="true">*</span></label>
+                                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Наприклад, Олена" required>
+                                    <small class="field-error" aria-live="polite"></small>
+                                </div>
+                                <div class="form-field">
+                                    <label for="phone">Номер телефону <span aria-hidden="true">*</span></label>
+                                    <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380 __ ___ __ __" required>
+                                    <small class="field-error" aria-live="polite"></small>
+                                </div>
+                                <div class="form-field">
+                                    <label for="animal">Тип тварини <span aria-hidden="true">*</span></label>
+                                    <select id="animal" name="animal" required>
+                                        <option value="">Оберіть тип</option>
+                                        <option value="cat">Кіт або кішка</option>
+                                        <option value="dog">Собака</option>
+                                        <option value="rodent">Гризун</option>
+                                        <option value="exotic">Екзотична тварина</option>
+                                        <option value="other">Інша тварина</option>
+                                    </select>
+                                    <small class="field-error" aria-live="polite"></small>
+                                </div>
+                                <div class="form-field">
+                                    <label for="preferred-time">Зручний час <span aria-hidden="true">*</span></label>
+                                    <input id="preferred-time" name="preferred-time" type="text" placeholder="Наприклад, вівторок після 16:00" required>
+                                    <small class="field-error" aria-live="polite"></small>
+                                </div>
+                                <div class="form-field form-field-wide">
+                                    <label for="comment">Що турбує?</label>
+                                    <textarea id="comment" name="comment" rows="4" placeholder="Коротко опишіть причину звернення"></textarea>
+                                </div>
+                            </div>
+                            <button class="button form-submit" type="submit">Надіслати заявку <span aria-hidden="true">→</span></button>
+                            <p class="form-note">Надсилаючи форму, ви погоджуєтеся на обробку контактних даних.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Підвал -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <a class="brand footer-brand" href="index.html#top" aria-label="MyVet — нагору">
+                <span class="brand-mark" aria-hidden="true">🐾</span>
+                <span class="brand-name"><strong>MyVet</strong><small>ветеринарна клініка</small></span>
+            </a>
+            <div class="footer-contact"><small>Адреса</small><strong>вул. Академіка Корольова, 54, Одеса</strong></div>
+            <div class="footer-contact"><small>Телефон</small><strong class="phone-pair"><a href="tel:+380978664789">+380 97 866 47 89</a></strong></div>
+            <div class="footer-social"><a href="https://instagram.com/myvet_clinic" target="_blank" rel="noopener noreferrer" aria-label="Instagram клініки">◎</a><a href="viber://chat?number=%2B380978664789" aria-label="Написати у Viber">✉</a></div>
+        </div>
+        <div class="container footer-bottom"><p>© <span id="current-year">2026</span> Ветеринарна клініка MyVet.</p><p>Одеса · щодня 08:00–19:00</p></div>
+    </footer>
+
+    <!-- Плаваюча кнопка з’являється після прокручування сторінки -->
+    <a class="floating-cta" href="#appointment" aria-label="Записатися на прийом"><span aria-hidden="true">＋</span><strong>Записатися</strong></a>
+
+    <!-- Стилізоване повідомлення після успішного заповнення форми -->
+    <dialog class="success-modal" id="success-modal" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Закрити повідомлення">×</button>
+        <div class="modal-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">Заявку прийнято</p>
+        <h2 id="modal-title">Дякуємо за довіру!</h2>
+        <p>Ми отримали ваші дані. Адміністратор клініки незабаром зателефонує, щоб узгодити час прийому.</p>
+        <button class="button modal-action" type="button">Зрозуміло</button>
+    </dialog>
+</body>
+</html>
